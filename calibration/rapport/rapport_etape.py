@@ -2,7 +2,7 @@
 
   python3 calibration/rapport/rapport_etape.py
 
-Écrit calibration/Rapport_etape_calibration_EH_2026-11-28_v1.6.pdf. Les figures sont dans calibration/rapport/figures/.
+Écrit calibration/Rapport_etape_calibration_EH_2026-11-30_v1.7.pdf. Les figures sont dans calibration/rapport/figures/.
 Les tableaux et chiffres des sections 6 et 9 sont lus dans calibration/sensibilite_ied.json et
 calibration/ecodotations.json : ils suivent le lot de calibration enregistré.
 Demande reportlab et les polices DejaVu (Sans, Serif, Math TeX Gyre)."""
@@ -25,9 +25,9 @@ from reportlab.platypus import (BaseDocTemplate, Frame, Image, KeepTogether, Lis
 from reportlab.platypus.tableofcontents import TableOfContents
 
 ICI = Path(__file__).resolve().parent
-SORTIE = ICI.parent / "Rapport_etape_calibration_EH_2026-11-28_v1.6.pdf"
-VERSION = "1.6"
-DATE = "28 novembre 2026"
+SORTIE = ICI.parent / "Rapport_etape_calibration_EH_2026-11-30_v1.7.pdf"
+VERSION = "1.7"
+DATE = "30 novembre 2026"
 PIED = f"Calibration empirique de l'Économie Homéostatique — rapport d'étape v{VERSION}, {DATE}"
 CAL = ICI.parent
 SENS = json.loads((CAL / "sensibilite_ied.json").read_text())
@@ -263,16 +263,9 @@ def couverture():
         Paragraph("Programme de recherche de l'Économie Homéostatique (EH)<br/>Benjamin Albouy, auteur du programme de "
                   f"recherche<br/>{DATE} — version {VERSION}", S["meta"]),
         Spacer(1, 10),
-        Paragraph("Version 1.6 : précise les outils de travail et la nature des contrôles intermédiaires "
-                  "(section 10.1). Version 1.5 : ajoute l'évolution de l'IED de 2015 à 2023 (section 6.6) et la variante de "
-                  f"{B} en standards de pouvoir d'achat (sections 4.2 et 9.3). "
-                  "Version 1.4 : révisée après le contrôle intermédiaire ASTRA-CAL du 27 novembre 2026 "
-                  "(section 10.4) — l'IRNR est calculé sur l'empreinte matière totale, périmètre des repères, ce qui "
-                  f"porte de 9 à {len(COMPLETS)} le nombre de pays complets ; l'assiette {Y} est lissée à valeur "
-                  "monétaire constante ; l'intégrité des lots, leur publication et l'historique des incidents sont "
-                  "renforcés. Version 1.3 : ajoute les écodotations (section 9). Version 1.2 : ajoute la "
-                  "visualisation sur la carte (section 8) et les scores des composantes IEE et IRNR. Version 1.1 : "
-                  "révisée après le contrôle intermédiaire ASTRA-EC du 27 novembre 2026 (section 10.3).<br/>"
+        Paragraph("Le code du dépôt, dont celui qui produit ce rapport, a été écrit avec Claude Opus (Anthropic) ; les "
+                  "contrôles intermédiaires ASTRA-EC et ASTRA-CAL ont été conduits avec Astra (OpenAI). Les choix de "
+                  "construction, leur justification et les décisions de calibration relèvent de l'auteur.<br/>"
                   "Dépôt de travail : github.com/BenEXN/Europe-Civilization (branche principale). Réponses Eurostat du "
                   f"lot {LOT}, traitées par le code de la version 1.6 (section 10.1).<br/>"
                   "Carte : benexn.github.io/Europe-Civilization<br/>"
@@ -354,12 +347,6 @@ def corps():
             "(section 10).")]
     # 3 ---------------------------------------------------------------------------------------------------------
     E += [h1("3. Lecture du WP et correspondance avec les données"),
-          h2("3.1 Travail sur le document source"),
-          p("La formalisation a été lue sur le PDF source du WP. Une première version texte, extraite automatiquement, "
-            "avait perdu les équations affichées (définition de K, équations (1) à (3) de la dynamique monétaire) ; "
-            "elle a été écartée. En mathématiques appliquées, travailler sur un texte dont des symboles ont disparu "
-            "n'est pas admissible."),
-          h2("3.2 Ce que les données peuvent alimenter"),
           tableau([
               ["Objet du WP", "Statut", "Alimentation possible par des données publiques"],
               ["S = (IBD, IEE, IRNR)", "Indicateurs normalisés, chaînes de construction à spécifier (§6.2)",
@@ -436,7 +423,7 @@ def corps():
                 "mensuel indique quand une année n'en porte plus ; la stabilité se constate ensuite d'un lot à l'autre.",
                 "<b>Déflateur du PIB plutôt que l'indice des prix à la consommation</b>, parce qu'il porte sur "
                 "l'ensemble de la production. Il ne corrige ni les niveaux de prix nationaux ni la composition des "
-                "dépenses ; une variante en parités de pouvoir d'achat est à comparer.",
+                "dépenses ; la variante en standards de pouvoir d'achat (section 4.2) en donne la comparaison.",
                 "<b>Vérification par extraction directe.</b> Les premières valeurs avaient été relevées par une lecture "
                 "indirecte des pages Eurostat ; l'exécution sur GitHub Actions, qui télécharge les fichiers eux-mêmes, a "
                 "confirmé les montants 2017 et 2025 à l'euro près, et le contrôle intermédiaire ASTRA-EC les a "
@@ -445,7 +432,8 @@ def corps():
     E += [h1("5. Séries candidates des composantes de S"),
           p("Le WP présente chacun des trois indicateurs comme le résultat d'une chaîne de construction : données, "
             "sous-indicateurs, protocoles, normalisation (§6.2). Trois modules rassemblent les séries publiques "
-            "disponibles à l'échelle des États membres, sans calculer les indicateurs. Les codes des tables ont été "
+            "disponibles à l'échelle des États membres. Ce sont des proxys, retenus à des fins illustratives pour les "
+            "besoins du projet ; les indicateurs sont à construire. Les codes des tables ont été "
             "établis en consultant le catalogue complet d'Eurostat ; la lecture exige les codes attendus et s'arrête "
             "sur une erreur si le schéma d'une table change."),
           h2("5.1 IRNR — ressources non renouvelables"),
@@ -559,7 +547,7 @@ def corps():
             "d'un pays par rapport au niveau de référence reste lisible d'un scénario à l'autre. Les rapports aux "
             "repères sont en échelle logarithmique, centrée sur 1."),
           figure("figure1.png", "Figure 1. Panneau EH et carte de l'IED en configuration de référence (réponses du lot "
-                 f"{LOT}, version {VERSION}). Les {lettres(len(COMPLETS))} pays colorés sont ceux qui disposent de toutes "
+                 f"{LOT}, version 1.6). Les {lettres(len(COMPLETS))} pays colorés sont ceux qui disposent de toutes "
                  "les séries."),
           figure("figure2.png", "Figure 2. Sélecteur de lentilles : groupe « Économie Homéostatique », IEE de référence "
                  "sur la carte, IBD désactivé."),
@@ -627,9 +615,6 @@ def corps():
           p(f"Les chiffres des sections 4 à 9 sont ceux du lot {LOT}, téléchargé et traité par le code de la version "
             "1.6. Pour les tables communes, ses réponses redonnent les résultats des lots du 27 novembre, sur lesquels "
             "portent les deux contrôles intermédiaires."),
-          p("Le code du dépôt, dont celui qui produit ce rapport, a été écrit avec Claude (Anthropic) ; les contrôles "
-            "intermédiaires ASTRA-EC et ASTRA-CAL ont été conduits avec l'assistant d'IA Astra. Les choix de "
-            "construction, leur justification et les décisions de calibration relèvent de l'auteur."),
           h2("10.2 Évaluation intermédiaire interne"),
           p("Avant la version 1.0, l'ensemble a été relu comme pour une présentation : tests du dépôt, calculs refaits à "
             "la main pour la France, codes Eurostat confrontés à leurs libellés officiels, chiffres de la note de "
@@ -821,6 +806,21 @@ def corps():
             "https://github.com/lmveprog/Europe-Civilization"):
         E.append(Paragraph(t, S["ref"]))
     del R
+    # Annexe ----------------------------------------------------------------------------------------------------
+    E += [h1("Annexe — Historique des versions"),
+          p("Version 1.7 : historique des versions placé en annexe et outils de travail déclarés en tête ; statut "
+            "illustratif des séries candidates (section 5) ; fonctions des trois canaux d'écodotation et "
+            "coresponsabilité des acteurs (section 9.1)."),
+          p("Version 1.6 : précise les outils de travail et la nature des contrôles intermédiaires. "
+                  "Version 1.5 : ajoute l'évolution de l'IED de 2015 à 2023 (section 6.6) et la variante de "
+                  f"{B} en standards de pouvoir d'achat (sections 4.2 et 9.3). "
+                  "Version 1.4 : révisée après le contrôle intermédiaire ASTRA-CAL du 27 novembre 2026 "
+                  "(section 10.4) — l'IRNR est calculé sur l'empreinte matière totale, périmètre des repères, ce qui "
+                  f"porte de 9 à {len(COMPLETS)} le nombre de pays complets ; l'assiette {Y} est lissée à valeur "
+                  "monétaire constante ; l'intégrité des lots, leur publication et l'historique des incidents sont "
+                  "renforcés. Version 1.3 : ajoute les écodotations (section 9). Version 1.2 : ajoute la "
+                  "visualisation sur la carte (section 8) et les scores des composantes IEE et IRNR. Version 1.1 : "
+                  "révisée après le contrôle intermédiaire ASTRA-EC du 27 novembre 2026 (section 10.3).")]
     return E
 
 
@@ -835,7 +835,7 @@ def section6():
           p("La normalisation sur [0, 2] demande une valeur de référence (la valeur 1) pour chaque sous-indicateur. "
             "Deux options ont été envisagées : des repères relatifs, comme la moyenne de l'UE à une date donnée, ou "
             "des repères absolus exprimés en grandeurs physiques par habitant. La seconde a été retenue : une moyenne "
-            "fixe des habitudes de consommation, que la littérature situe au-delà des repères de soutenabilité, et ne "
+            "fige des habitudes de consommation, que la littérature situe au-delà des repères de soutenabilité, et ne "
             "renseigne pas l'état biophysique. Les repères retenus sont des repères normatifs publiés — cibles, "
             "budgets ou limites globales — répartis à parts égales par habitant ; chacun est employé comme scénario de "
             "référence, avec sa nature et son périmètre. Là où aucun repère n'est retenu, l'inconnue est déclarée "
@@ -1058,7 +1058,7 @@ def ecodotations():
           f"la fonte et de la création secondaire. Dans la formalisation (§5.5), {B}, <i>c</i> et {Y} définissent le "
           "flux primaire de référence <i>e</i><sub>base</sub>, modulé par le coefficient de régulation : <i>e</i> = "
           "<i>u</i> · <i>e</i><sub>base</sub>, avec <i>u</i> = Φ(IED) ; <i>u</i> = 1 est le régime neutre."),
-        p("Sur la calibration de ces flux, le WP pose quatre éléments :"),
+        p("Sur la calibration de ces flux, le WP pose cinq éléments :"),
         puces("<b>Statut des valeurs.</b> Les valeurs numériques, dont le niveau d'écodotation, sont des ordres de "
               "grandeur exploratoires, un point de départ pour la modélisation et l'analyse de sensibilité ; leur "
               "détermination empirique relève d'un programme de recherche fondé sur l'analyse macroéconomique, les "
@@ -1066,10 +1066,18 @@ def ecodotations():
               f"<b>{B}.</b> La valeur de 22 000 € (valeur monétaire constante, base 2017, note 47) est un point de "
               "calibration initial susceptible de variation et d'étude de sensibilité ; les montants de création "
               "primaire et d'écodotation sont exprimés à valeur monétaire constante.",
-              "<b>Architecture et calibrage.</b> La tripartition des canaux relève de l'architecture du cadre ; leur "
-              f"poids relatif — {B}, la parité entre DTCIT et DTETA, l'assiette {Y} — relève du calibrage. La "
-              f"définition de l'assiette de {Y}, de sa méthode de lissage et de ses éléments de calibration est une "
-              "question de recherche.",
+              "<b>Fonctions des canaux et coresponsabilité.</b> Les trois canaux soutiennent des fonctions "
+              "complémentaires et non substituables : l'État assure les infrastructures, les protections collectives "
+              "et la régulation ; les citoyens portent les besoins, les compétences et la légitimation démocratique ; "
+              "les entreprises opèrent la transformation productive. Indexés sur le même IED, ils lient l'intérêt "
+              "monétaire de chaque catégorie d'agents à l'état d'ensemble du système, dont citoyens, États et "
+              "entreprises sont ainsi coresponsables.",
+              "<b>Architecture et calibrage.</b> La tripartition des canaux relève de l'architecture du cadre. Leur "
+              f"poids relatif — {B}, la parité entre DTCIT et DTETA, l'assiette {Y} — relève du calibrage, qui fixe "
+              "la part de chaque acteur dans cette coresponsabilité. Il s'agit d'y trouver un équilibre entre les "
+              "possibilités ouvertes à chacun, de sorte qu'à côté des activités existantes une seconde voie soit "
+              "possible : tirer son revenu de la préservation du vivant. La définition de l'assiette de "
+              f"{Y}, de sa méthode de lissage et de ses éléments de calibration est une question de recherche.",
               "<b>Problème E2.</b> La calibration des coefficients d'écodotation est un problème empirique du "
               "programme : sur quelles bases empiriques calibrer ces paramètres, et quels effets différentes valeurs "
               "produisent sur les flux de création primaire, la distribution, les prix, l'activité économique et le "
@@ -1130,9 +1138,9 @@ def ecodotations():
           "empreinte matière) attribuant toutefois aux pays les pressions liées à leur consommation. Trois lentilles "
           "du groupe « Économie Homéostatique » donnent le canal État et le canal entreprises au flux de référence, et "
           "DG à <i>u</i> = IED national. La masse monétaire, la fonte et la création secondaire ne sont pas "
-          "représentées (section 3.2). Lien direct de la figure 4 : #eh=monnaie.dg.nat.pib.0.reference.20002."),
+          "représentées (section 3). Lien direct de la figure 4 : #eh=monnaie.dg.nat.pib.0.reference.20002."),
         figure("figure4.png", "Figure 4. Exercice monétaire : dotation globale en part du PIB, <i>u</i> = "
-               f"Φ<sub>0</sub>(IED national), configuration de référence (réponses du lot {LOT}, version {VERSION})."),
+               f"Φ<sub>0</sub>(IED national), configuration de référence (réponses du lot {LOT}, version 1.6)."),
     ]
     return E
 

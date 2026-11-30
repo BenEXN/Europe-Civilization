@@ -2,9 +2,9 @@
 
 Exécute rapport_etape.py avec les textes anglais de rapport_etape_en.json : la mise en page, les tableaux et les
 figures sont ceux du rapport français ; les nombres des cellules sont convertis au format anglais. Les traductions
-correspondent au lot de la version 1.6 : si un texte français n'a pas de traduction, la génération s'arrête et le liste.
+correspondent au rapport de la version 1.7 : si un texte français n'a pas de traduction, la génération s'arrête et le liste.
 
-Écrit calibration/Calibration_progress_report_EH_2026-11-28_v1.6_EN.pdf.
+Écrit calibration/Calibration_progress_report_EH_2026-11-30_v1.7_EN.pdf.
 """
 import json
 import re
@@ -49,10 +49,10 @@ rpp.Paragraph = Paragraphe
 
 src = SOURCE.read_text(encoding="utf-8")
 REMPLACEMENTS = [
-    ('SORTIE = ICI.parent / "Rapport_etape_calibration_EH_2026-11-28_v1.6.pdf"',
-     'SORTIE = ICI.parent / "Calibration_progress_report_EH_2026-11-28_v1.6_EN.pdf"'),
+    ('SORTIE = ICI.parent / "Rapport_etape_calibration_EH_2026-11-30_v1.7.pdf"',
+     'SORTIE = ICI.parent / "Calibration_progress_report_EH_2026-11-30_v1.7_EN.pdf"'),
     ('PIED = f"Calibration empirique de l\'Économie Homéostatique — rapport d\'étape v{VERSION}, {DATE}"',
-     'PIED = f"Empirical calibration of Homeostatic Economics — progress report v{VERSION}, 28 November 2026 — English translation"'),
+     'PIED = f"Empirical calibration of Homeostatic Economics — progress report v{VERSION}, 30 November 2026 — English translation"'),
     ('title=f"Calibration empirique de l\'Économie Homéostatique — rapport "\n                         f"d\'étape v{VERSION}"',
      'title=f"Empirical calibration of Homeostatic Economics — progress report v{VERSION} (English translation)"'),
     ('if texte != "Sommaire":', 'if texte != "Contents":'),
