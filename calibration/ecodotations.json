@@ -124,15 +124,15 @@
     "dg_pib_u1": 2.3530765871146504
    },
    "u_ied": {
-    "u": 0.6866886151729518,
-    "dteta_pib": 0.35591860812912507,
-    "dtcit_pib": 0.35591860812912507,
-    "dtent_pib_reference": 0.9426470546490195,
-    "dtent_pib_sans_amortissements": 0.850734206081542,
-    "dtent_pib_societes_non_financieres": 0.9004986477824036,
-    "dg_pib_reference": 1.6544842709072696,
-    "dg_pib_sans_amortissements": 1.562571422339792,
-    "dg_pib_societes_non_financieres": 1.6123358640406538
+    "u": 0.710785919043339,
+    "dteta_pib": 0.36840851791312906,
+    "dtcit_pib": 0.36840851791312906,
+    "dtent_pib_reference": 0.9757264621366211,
+    "dtent_pib_sans_amortissements": 0.8805882042750555,
+    "dtent_pib_societes_non_financieres": 0.9320989817198172,
+    "dg_pib_reference": 1.712543497962879,
+    "dg_pib_sans_amortissements": 1.6174052401013135,
+    "dg_pib_societes_non_financieres": 1.6689160175460753
    }
   },
   "BE": {
@@ -210,9 +210,9 @@
     "dtcit_pib": 0.9309971786933829
    },
    "u_ied": {
-    "u": 0.565737171187397,
-    "dteta_pib": 1.044727564113412,
-    "dtcit_pib": 1.044727564113412
+    "u": 0.5831862478279872,
+    "dteta_pib": 1.0769501796019632,
+    "dtcit_pib": 1.0769501796019632
    }
   },
   "CY": {
@@ -331,15 +331,15 @@
     "dg_pib_u1": 2.8162179827957328
    },
    "u_ied": {
-    "u": 0.7128401490437019,
-    "dteta_pib": 0.6620036434443534,
-    "dtcit_pib": 0.6620036434443534,
-    "dtent_pib_reference": 1.0725730634344535,
-    "dtent_pib_sans_amortissements": 0.9796925445337955,
-    "dtent_pib_societes_non_financieres": 1.0366909591675562,
-    "dg_pib_reference": 2.39658035032316,
-    "dg_pib_sans_amortissements": 2.303699831422502,
-    "dg_pib_societes_non_financieres": 2.3606982460562627
+    "u": 0.7033346190603246,
+    "dteta_pib": 0.6531760044704443,
+    "dtcit_pib": 0.6531760044704443,
+    "dtent_pib_reference": 1.0582705926385583,
+    "dtent_pib_sans_amortissements": 0.9666286102575764,
+    "dtent_pib_societes_non_financieres": 1.0228669664967125,
+    "dg_pib_reference": 2.364622601579447,
+    "dg_pib_sans_amortissements": 2.2729806191984645,
+    "dg_pib_societes_non_financieres": 2.329218975437601
    }
   },
   "DE": {
@@ -471,15 +471,15 @@
     "dg_pib_u1": 2.3164377904851925
    },
    "u_ied": {
-    "u": 0.7592082275747757,
-    "dteta_pib": 0.40484507508290835,
-    "dtcit_pib": 0.40484507508290835,
-    "dtent_pib_reference": 1.002397062251527,
-    "dtent_pib_sans_amortissements": 0.9197819049396015,
-    "dtent_pib_societes_non_financieres": 0.9521374104031358,
-    "dg_pib_reference": 1.812087212417344,
-    "dg_pib_sans_amortissements": 1.7294720551054181,
-    "dg_pib_societes_non_financieres": 1.7618275605689524
+    "u": 0.7489218232438564,
+    "dteta_pib": 0.39935988672162437,
+    "dtcit_pib": 0.39935988672162437,
+    "dtent_pib_reference": 0.988815726976246,
+    "dtent_pib_sans_amortissements": 0.9073199106844878,
+    "dtent_pib_societes_non_financieres": 0.9392370360048137,
+    "dg_pib_reference": 1.7875355004194948,
+    "dg_pib_sans_amortissements": 1.7060396841277365,
+    "dg_pib_societes_non_financieres": 1.7379568094480624
    }
   },
   "DK": {
@@ -716,15 +716,15 @@
     "dg_pib_u1": 2.562261482817004
    },
    "u_ied": {
-    "u": 0.7839756203702599,
-    "dteta_pib": 0.6901649747300638,
-    "dtcit_pib": 0.6901649747300638,
-    "dtent_pib_reference": 0.9752791852589296,
-    "dtent_pib_sans_amortissements": 0.8911364510667311,
-    "dtent_pib_societes_non_financieres": 0.9404479590790217,
-    "dg_pib_reference": 2.355609134719057,
-    "dg_pib_sans_amortissements": 2.271466400526859,
-    "dg_pib_societes_non_financieres": 2.3207779085391493
+    "u": 0.7585561013964397,
+    "dteta_pib": 0.6677871593817607,
+    "dtcit_pib": 0.6677871593817607,
+    "dtent_pib_reference": 0.9436568654950156,
+    "dtent_pib_sans_amortissements": 0.8622423638813984,
+    "dtent_pib_societes_non_financieres": 0.9099550022592555,
+    "dg_pib_reference": 2.279231184258537,
+    "dg_pib_sans_amortissements": 2.19781668264492,
+    "dg_pib_societes_non_financieres": 2.245529321022777
    }
   },
   "FI": {
@@ -785,15 +785,15 @@
     "dg_pib_u1": 2.48495229671094
    },
    "u_ied": {
-    "u": 0.5424152793664915,
-    "dteta_pib": 0.3021801885524183,
-    "dtcit_pib": 0.3021801885524183,
-    "dtent_pib_reference": 0.7314368533518876,
-    "dtent_pib_sans_amortissements": 0.6693489124824803,
-    "dtent_pib_societes_non_financieres": 0.7054361334669087,
-    "dg_pib_reference": 1.335797230456724,
-    "dg_pib_sans_amortissements": 1.273709289587317,
-    "dg_pib_societes_non_financieres": 1.3097965105717453
+    "u": 0.5676417509351459,
+    "dteta_pib": 0.31623388546160447,
+    "dtcit_pib": 0.31623388546160447,
+    "dtent_pib_reference": 0.7654542781687139,
+    "dtent_pib_sans_amortissements": 0.7004787717481892,
+    "dtent_pib_societes_non_financieres": 0.7382443253474706,
+    "dg_pib_reference": 1.3979220490919226,
+    "dg_pib_sans_amortissements": 1.3329465426713982,
+    "dg_pib_societes_non_financieres": 1.3707120962706796
    }
   },
   "FR": {
@@ -854,15 +854,15 @@
     "dg_pib_u1": 2.548013653335829
    },
    "u_ied": {
-    "u": 0.7169617290834253,
-    "dteta_pib": 0.47248970728941425,
-    "dtcit_pib": 0.47248970728941425,
-    "dtent_pib_reference": 0.9647124886215546,
-    "dtent_pib_sans_amortissements": 0.8891431190601681,
-    "dtent_pib_societes_non_financieres": 0.8916357109407088,
-    "dg_pib_reference": 1.909691903200383,
-    "dg_pib_sans_amortissements": 1.8341225336389964,
-    "dg_pib_societes_non_financieres": 1.8366151255195375
+    "u": 0.7096955405168873,
+    "dteta_pib": 0.4677011681392113,
+    "dtcit_pib": 0.4677011681392113,
+    "dtent_pib_reference": 0.9549354216311313,
+    "dtent_pib_sans_amortissements": 0.8801319245937768,
+    "dtent_pib_societes_non_financieres": 0.8825992548154469,
+    "dg_pib_reference": 1.890337757909554,
+    "dg_pib_sans_amortissements": 1.8155342608721992,
+    "dg_pib_societes_non_financieres": 1.8180015910938696
    }
   },
   "HR": {
@@ -970,15 +970,15 @@
     "dg_pib_u1": 2.5161317255166007
    },
    "u_ied": {
-    "u": 0.6582619182968458,
-    "dteta_pib": 0.8664829404881282,
-    "dtcit_pib": 0.8664829404881282,
-    "dtent_pib_reference": 0.6668798575524469,
-    "dtent_pib_sans_amortissements": 0.6112661282479397,
-    "dtent_pib_societes_non_financieres": 0.6414498499134017,
-    "dg_pib_reference": 2.3998457385287035,
-    "dg_pib_sans_amortissements": 2.344232009224196,
-    "dg_pib_societes_non_financieres": 2.3744157308896585
+    "u": 0.6411506547505142,
+    "dteta_pib": 0.8439590521376457,
+    "dtcit_pib": 0.8439590521376457,
+    "dtent_pib_reference": 0.6495445740138752,
+    "dtent_pib_sans_amortissements": 0.5953765020571088,
+    "dtent_pib_societes_non_financieres": 0.6247756095714694,
+    "dg_pib_reference": 2.3374626782891665,
+    "dg_pib_sans_amortissements": 2.2832946063324,
+    "dg_pib_societes_non_financieres": 2.3126937138467607
    }
   },
   "HU": {
@@ -1039,15 +1039,15 @@
     "dg_pib_u1": 2.866517797777131
    },
    "u_ied": {
-    "u": 0.6747795568558852,
-    "dteta_pib": 0.8937766375629208,
-    "dtcit_pib": 0.8937766375629208,
-    "dtent_pib_reference": 0.8883436789447724,
-    "dtent_pib_sans_amortissements": 0.8214368400559515,
-    "dtent_pib_societes_non_financieres": 0.864467668657246,
-    "dg_pib_reference": 2.675896954070614,
-    "dg_pib_sans_amortissements": 2.6089901151817934,
-    "dg_pib_societes_non_financieres": 2.6520209437830875
+    "u": 0.68340659079667,
+    "dteta_pib": 0.9052035418154197,
+    "dtcit_pib": 0.9052035418154197,
+    "dtent_pib_reference": 0.8997011230040549,
+    "dtent_pib_sans_amortissements": 0.8319388824301949,
+    "dtent_pib_societes_non_financieres": 0.8755198587279803,
+    "dg_pib_reference": 2.710108206634894,
+    "dg_pib_sans_amortissements": 2.6423459660610344,
+    "dg_pib_societes_non_financieres": 2.6859269423588197
    }
   },
   "IE": {
@@ -1108,15 +1108,15 @@
     "dg_pib_u1": 1.881108356470432
    },
    "u_ied": {
-    "u": 0.5221627621550935,
-    "dteta_pib": 0.14465115205048062,
-    "dtcit_pib": 0.14465115205048062,
-    "dtent_pib_reference": 0.6958535353895282,
-    "dtent_pib_sans_amortissements": 0.5782575528065156,
-    "dtent_pib_societes_non_financieres": 0.6489509469579955,
-    "dg_pib_reference": 0.9851558394904893,
-    "dg_pib_sans_amortissements": 0.867559856907477,
-    "dg_pib_societes_non_financieres": 0.9382532510589566
+    "u": 0.5031700628135571,
+    "dteta_pib": 0.13938973542061067,
+    "dtcit_pib": 0.13938973542061067,
+    "dtent_pib_reference": 0.6705431572061966,
+    "dtent_pib_sans_amortissements": 0.557224509781581,
+    "dtent_pib_societes_non_financieres": 0.6253465631982098,
+    "dg_pib_reference": 0.949322628047418,
+    "dg_pib_sans_amortissements": 0.8360039806228025,
+    "dg_pib_societes_non_financieres": 0.904126034039431
    }
   },
   "IT": {
@@ -1177,15 +1177,15 @@
     "dg_pib_u1": 2.5365008290092064
    },
    "u_ied": {
-    "u": 0.7915602295090076,
-    "dteta_pib": 0.5938706316175475,
-    "dtcit_pib": 0.5938706316175475,
-    "dtent_pib_reference": 1.0540751240506414,
-    "dtent_pib_sans_amortissements": 0.9752181581482089,
-    "dtent_pib_societes_non_financieres": 1.014905108353065,
-    "dg_pib_reference": 2.2418163872857364,
-    "dg_pib_sans_amortissements": 2.162959421383304,
-    "dg_pib_societes_non_financieres": 2.2026463715881595
+    "u": 0.7714148208906455,
+    "dteta_pib": 0.5787564734090165,
+    "dtcit_pib": 0.5787564734090165,
+    "dtent_pib_reference": 1.02724864477992,
+    "dtent_pib_sans_amortissements": 0.9503986086615851,
+    "dtent_pib_societes_non_financieres": 0.9890755159172274,
+    "dg_pib_reference": 2.184761591597953,
+    "dg_pib_sans_amortissements": 2.107911555479618,
+    "dg_pib_societes_non_financieres": 2.1465884627352603
    }
   },
   "LT": {
@@ -1246,15 +1246,15 @@
     "dg_pib_u1": 2.5379703803768843
    },
    "u_ied": {
-    "u": 0.552823435112875,
-    "dteta_pib": 0.5725085161919676,
-    "dtcit_pib": 0.5725085161919676,
-    "dtent_pib_reference": 0.6594918790484906,
-    "dtent_pib_sans_amortissements": 0.620862131633381,
-    "dtent_pib_societes_non_financieres": 0.6417084077605328,
-    "dg_pib_reference": 1.8045089114324258,
-    "dg_pib_sans_amortissements": 1.765879164017316,
-    "dg_pib_societes_non_financieres": 1.7867254401444679
+    "u": 0.5561663487231486,
+    "dteta_pib": 0.5759704651420603,
+    "dtcit_pib": 0.5759704651420603,
+    "dtent_pib_reference": 0.6634798148672498,
+    "dtent_pib_sans_amortissements": 0.6246164740474592,
+    "dtent_pib_societes_non_financieres": 0.6455888072405073,
+    "dg_pib_reference": 1.8154207451513704,
+    "dg_pib_sans_amortissements": 1.7765574043315797,
+    "dg_pib_societes_non_financieres": 1.797529737524628
    }
   },
   "LU": {
@@ -1373,31 +1373,31 @@
     "dg_pib_u1": 3.0002293473248964
    },
    "u_ied": {
-    "u": 0.6177029858319926,
-    "dteta_pib": 0.8043732263157679,
-    "dtcit_pib": 0.8043732263157679,
-    "dtent_pib_reference": 0.8152677622693967,
-    "dtent_pib_sans_amortissements": 0.7497127320134576,
-    "dtent_pib_societes_non_financieres": 0.7901458031238827,
-    "dg_pib_reference": 2.4240142149009327,
-    "dg_pib_sans_amortissements": 2.358459184644994,
-    "dg_pib_societes_non_financieres": 2.3988922557554186
+    "u": 0.5975616153956342,
+    "dteta_pib": 0.7781451207506103,
+    "dtcit_pib": 0.7781451207506103,
+    "dtent_pib_reference": 0.7886844198195109,
+    "dtent_pib_sans_amortissements": 0.7252669349189226,
+    "dtent_pib_societes_non_financieres": 0.7643816095154993,
+    "dg_pib_reference": 2.3449746613207316,
+    "dg_pib_sans_amortissements": 2.281557176420143,
+    "dg_pib_societes_non_financieres": 2.3206718510167197
    }
   },
   "MT": {
    "disponible": true,
-   "pib_mio_eur": 20914.5,
+   "pib_mio_eur": 20932.1,
    "population_milliers": 553.58,
    "codes": [],
    "u1": {
-    "dteta_pib": 0.721067730178664,
-    "dtcit_pib": 0.721067730178664
+    "dteta_pib": 0.7204614464302038,
+    "dtcit_pib": 0.7204614464302038
    },
    "assiettes": {
     "reference": {
      "y_mio_eur": 35733.6,
      "y_mio_eur_nominal": 33843.3,
-     "dtent_pib_u1_nominal": 1.6181755879095048,
+     "dtent_pib_u1_nominal": 1.616815003431731,
      "y_par_annee": {
       "2021": 28609.0,
       "2022": 34146.0,
@@ -1435,13 +1435,13 @@
        "code": "p"
       }
      ],
-     "dtent_pib_u1": 1.7085559411296913,
-     "dg_pib_u1": 3.1506914014870193
+     "dtent_pib_u1": 1.70711936359739,
+     "dg_pib_u1": 3.148042256457798
     },
     "sans_amortissements": {
      "y_mio_eur": 34102.5,
      "y_mio_eur_nominal": 32299.0,
-     "dtent_pib_u1_nominal": 1.5443352697889023,
+     "dtent_pib_u1_nominal": 1.5430367712747408,
      "y_par_annee": {
       "2021": 27266.0,
       "2022": 32634.0,
@@ -1469,13 +1469,13 @@
        "code": "p"
       }
      ],
-     "dtent_pib_u1": 1.6305653581437605,
-     "dg_pib_u1": 3.0727008185010884
+     "dtent_pib_u1": 1.6291943561753326,
+     "dg_pib_u1": 3.0701172490357402
     },
     "societes_non_financieres": {
      "y_mio_eur": 32202.7,
      "y_mio_eur_nominal": 30509.0,
-     "dtent_pib_u1_nominal": 1.4587487150063354,
+     "dtent_pib_u1_nominal": 1.4575221788544868,
      "y_par_annee": {
       "2021": 25561.0,
       "2022": 30737.0,
@@ -1498,16 +1498,16 @@
        "code": "p"
       }
      ],
-     "dtent_pib_u1": 1.5397327921325317,
-     "dg_pib_u1": 2.9818682524898596
+     "dtent_pib_u1": 1.538438163445418,
+     "dg_pib_u1": 2.9793610563058257
     }
    },
    "variante_spa": {
     "niveau_prix": 90.8,
     "code_niveau_prix": "",
-    "dteta_pib": 0.5464934941268477,
-    "dtcit_pib": 0.5464934941268477,
-    "dg_pib_u1": 2.8015429293833867
+    "dteta_pib": 0.5460339948173358,
+    "dtcit_pib": 0.5460339948173358,
+    "dg_pib_u1": 2.7991873532320617
    }
   },
   "NL": {
@@ -1568,15 +1568,15 @@
     "dg_pib_u1": 2.2534658095109137
    },
    "u_ied": {
-    "u": 0.8986682629998889,
-    "dteta_pib": 0.4167665872448341,
-    "dtcit_pib": 0.4167665872448341,
-    "dtent_pib_reference": 1.2069298411020497,
-    "dtent_pib_sans_amortissements": 1.1262050714277572,
-    "dtent_pib_societes_non_financieres": 1.1424546755253548,
-    "dg_pib_reference": 2.0404630155917176,
-    "dg_pib_sans_amortissements": 1.9597382459174253,
-    "dg_pib_societes_non_financieres": 1.9759878500150232
+    "u": 0.8479208664430049,
+    "dteta_pib": 0.3932319636853334,
+    "dtcit_pib": 0.3932319636853334,
+    "dtent_pib_reference": 1.1387750505252847,
+    "dtent_pib_sans_amortissements": 1.062608772640776,
+    "dtent_pib_societes_non_financieres": 1.0779407688323368,
+    "dg_pib_reference": 1.9252389778959513,
+    "dg_pib_sans_amortissements": 1.8490727000114429,
+    "dg_pib_societes_non_financieres": 1.8644046962030036
    }
   },
   "PL": {
@@ -1637,15 +1637,15 @@
     "dg_pib_u1": 2.794625732372137
    },
    "u_ied": {
-    "u": 0.6360182850400363,
-    "dteta_pib": 0.8671091603177835,
-    "dtcit_pib": 0.8671091603177835,
-    "dtent_pib_reference": 0.7989043984474713,
-    "dtent_pib_sans_amortissements": 0.753148299305775,
-    "dtent_pib_societes_non_financieres": 0.7749320431370023,
-    "dg_pib_reference": 2.533122719083038,
-    "dg_pib_sans_amortissements": 2.487366619941342,
-    "dg_pib_societes_non_financieres": 2.509150363772569
+    "u": 0.6353423285108754,
+    "dteta_pib": 0.8661876017522538,
+    "dtcit_pib": 0.8661876017522538,
+    "dtent_pib_reference": 0.798055327505632,
+    "dtent_pib_sans_amortissements": 0.7523478576796193,
+    "dtent_pib_societes_non_financieres": 0.7741084498747716,
+    "dg_pib_reference": 2.5304305310101394,
+    "dg_pib_sans_amortissements": 2.484723061184127,
+    "dg_pib_societes_non_financieres": 2.506483653379279
    }
   },
   "PT": {
@@ -1706,15 +1706,15 @@
     "dg_pib_u1": 2.739470831160726
    },
    "u_ied": {
-    "u": 0.7755434484703958,
-    "dteta_pib": 0.826664485547349,
-    "dtcit_pib": 0.826664485547349,
-    "dtent_pib_reference": 0.9888300854415408,
-    "dtent_pib_sans_amortissements": 0.9153876246880039,
-    "dtent_pib_societes_non_financieres": 0.9512766386709713,
-    "dg_pib_reference": 2.6421590565362387,
-    "dg_pib_sans_amortissements": 2.568716595782702,
-    "dg_pib_societes_non_financieres": 2.6046056097656693
+    "u": 0.7802315680407864,
+    "dteta_pib": 0.8316616291122712,
+    "dtcit_pib": 0.8316616291122712,
+    "dtent_pib_reference": 0.9948075115734908,
+    "dtent_pib_sans_amortissements": 0.9209210949871307,
+    "dtent_pib_societes_non_financieres": 0.9570270561819498,
+    "dg_pib_reference": 2.658130769798033,
+    "dg_pib_sans_amortissements": 2.5842443532116732,
+    "dg_pib_societes_non_financieres": 2.620350314406492
    }
   },
   "RO": {
@@ -1775,15 +1775,15 @@
     "dg_pib_u1": 2.650525952075102
    },
    "u_ied": {
-    "u": 0.552439270531897,
-    "dteta_pib": 0.8938126425451698,
-    "dtcit_pib": 0.8938126425451698,
-    "dtent_pib_reference": 0.6092780829284486,
-    "dtent_pib_sans_amortissements": 0.5458735047220737,
-    "dtent_pib_societes_non_financieres": 0.5966076160053547,
-    "dg_pib_reference": 2.3969033680187883,
-    "dg_pib_sans_amortissements": 2.3334987898124133,
-    "dg_pib_societes_non_financieres": 2.3842329010956944
+    "u": 0.553552307395489,
+    "dteta_pib": 0.8956134674925699,
+    "dtcit_pib": 0.8956134674925699,
+    "dtent_pib_reference": 0.6105056368020628,
+    "dtent_pib_sans_amortissements": 0.5469733130920125,
+    "dtent_pib_societes_non_financieres": 0.597809641829975,
+    "dg_pib_reference": 2.4017325717872025,
+    "dg_pib_sans_amortissements": 2.338200248077152,
+    "dg_pib_societes_non_financieres": 2.3890365768151147
    }
   },
   "SE": {
@@ -1844,15 +1844,15 @@
     "dg_pib_u1": 2.4851568951670084
    },
    "u_ied": {
-    "u": 0.6739274998740197,
-    "dteta_pib": 0.3636141259166241,
-    "dtcit_pib": 0.3636141259166241,
-    "dtent_pib_reference": 0.9603681195621746,
-    "dtent_pib_sans_amortissements": 0.8709062645855766,
-    "dtent_pib_societes_non_financieres": 0.932675013113145,
-    "dg_pib_reference": 1.6875963713954225,
-    "dg_pib_sans_amortissements": 1.598134516418825,
-    "dg_pib_societes_non_financieres": 1.6599032649463932
+    "u": 0.6994480984296012,
+    "dteta_pib": 0.3773836339696291,
+    "dtcit_pib": 0.3773836339696291,
+    "dtent_pib_reference": 0.9967357841099287,
+    "dtent_pib_sans_amortissements": 0.9038861461932931,
+    "dtent_pib_societes_non_financieres": 0.9679939822855439,
+    "dg_pib_reference": 1.7515030520491865,
+    "dg_pib_sans_amortissements": 1.6586534141325515,
+    "dg_pib_societes_non_financieres": 1.722761250224802
    }
   },
   "SI": {
@@ -1913,15 +1913,15 @@
     "dg_pib_u1": 2.6045809245058713
    },
    "u_ied": {
-    "u": 0.704934271796249,
-    "dteta_pib": 0.63511473135617,
-    "dtcit_pib": 0.63511473135617,
-    "dtent_pib_reference": 0.9221291952032281,
-    "dtent_pib_sans_amortissements": 0.8485247241007632,
-    "dtent_pib_societes_non_financieres": 0.8938854959484702,
-    "dg_pib_reference": 2.192358657915568,
-    "dg_pib_sans_amortissements": 2.118754186813103,
-    "dg_pib_societes_non_financieres": 2.1641149586608104
+    "u": 0.7168516107011854,
+    "dteta_pib": 0.6458517288322649,
+    "dtcit_pib": 0.6458517288322649,
+    "dtent_pib_reference": 0.9377183452460699,
+    "dtent_pib_sans_amortissements": 0.8628695461797914,
+    "dtent_pib_societes_non_financieres": 0.9089971692258678,
+    "dg_pib_reference": 2.2294218029105997,
+    "dg_pib_sans_amortissements": 2.154573003844321,
+    "dg_pib_societes_non_financieres": 2.2007006268903977
    }
   },
   "SK": {
@@ -1982,15 +1982,15 @@
     "dg_pib_u1": 3.179522343940781
    },
    "u_ied": {
-    "u": 0.7069977434162819,
-    "dteta_pib": 0.8467195583184,
-    "dtcit_pib": 0.8467195583184,
-    "dtent_pib_reference": 1.1171232928853765,
-    "dtent_pib_sans_amortissements": 1.0420102433038212,
-    "dtent_pib_societes_non_financieres": 1.091113583270476,
-    "dg_pib_reference": 2.810562409522176,
-    "dg_pib_sans_amortissements": 2.7354493599406213,
-    "dg_pib_societes_non_financieres": 2.784552699907276
+    "u": 0.755801029055166,
+    "dteta_pib": 0.9051676889460416,
+    "dtcit_pib": 0.9051676889460416,
+    "dtent_pib_reference": 1.194237099349727,
+    "dtent_pib_sans_amortissements": 1.113939077612217,
+    "dtent_pib_societes_non_financieres": 1.166431967755703,
+    "dg_pib_reference": 3.0045724772418105,
+    "dg_pib_sans_amortissements": 2.9242744555043005,
+    "dg_pib_societes_non_financieres": 2.976767345647786
    }
   },
   "EU27_2020": {
@@ -2033,7 +2033,7 @@
    "iee_co2_empreinte": 6.8422,
    "iee_azote": 22.3301,
    "iee_phosphore": 1.9261,
-   "irnr_rmc_totale": 14.1639
+   "irnr_rmc_totale": 14.7007
   },
   "methode": "grandeurs physiques par habitant agrégées (pondération par la population), puis normalisées",
   "grille": [
@@ -3492,8 +3492,8 @@
     "poids": "égaux (V1.0)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 0.5,
-    "ied": 0.4469,
-    "ied_brut": 0.4469350028406229
+    "ied": 0.4414,
+    "ied_brut": 0.4414282428615419
    },
    {
     "normalisation": "ratio : T/x",
@@ -3501,8 +3501,8 @@
     "poids": "égaux (V1.0)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 1.0,
-    "ied": 0.5631,
-    "ied_brut": 0.5631028180137256
+    "ied": 0.5562,
+    "ied_brut": 0.5561647351993629
    },
    {
     "normalisation": "ratio : T/x",
@@ -3510,8 +3510,8 @@
     "poids": "égaux (V1.0)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 1.5,
-    "ied": 0.6446,
-    "ied_brut": 0.6445918158022287
+    "ied": 0.6366,
+    "ied_brut": 0.6366496935886131
    },
    {
     "normalisation": "ratio : T/x",
@@ -3519,8 +3519,8 @@
     "poids": "égaux (V1.0)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 2.0,
-    "ied": 0.7095,
-    "ied_brut": 0.7094650936706149
+    "ied": 0.7007,
+    "ied_brut": 0.7007236570868854
    },
    {
     "normalisation": "ratio : T/x",
@@ -3537,350 +3537,350 @@
     "poids": "égaux (V1.0)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 0.5,
-    "ied": 0.3958,
-    "ied_brut": 0.3957827588635354
+    "ied": 0.3909,
+    "ied_brut": 0.39090625413003355
    },
    {
     "normalisation": "ratio : T/x",
     "agregation": "moyenne géométrique (V1.0)",
     "poids": "égaux (V1.0)",
     "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.4925,
+    "ied_brut": 0.49251101811398396
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.5638,
+    "ied_brut": 0.5637843770495194
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.6205,
+    "ied_brut": 0.6205249990269636
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.4554,
+    "ied_brut": 0.4553942976799828
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.644,
+    "ied_brut": 0.6440247920064023
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.7888,
+    "ied_brut": 0.788766061058876
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.9108,
+    "ied_brut": 0.9107885953599657
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.4157,
+    "ied_brut": 0.4157162156642486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.5879,
+    "ied_brut": 0.5879115102907988
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.72,
+    "ied_brut": 0.7200416070607393
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.8314,
+    "ied_brut": 0.8314324313284971
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.4169,
+    "ied_brut": 0.41691619541819086
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.4958,
+    "ied_brut": 0.49579970595117745
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.5487,
+    "ied_brut": 0.548692570368904
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.5896,
+    "ied_brut": 0.5896085379333972
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.3806,
+    "ied_brut": 0.3805906746996252
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.4526,
+    "ied_brut": 0.45260113825648035
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.5009,
+    "ied_brut": 0.5008854965442324
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.5382,
+    "ied_brut": 0.5382364938729367
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.453,
+    "ied_brut": 0.4530477671447536
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.5388,
+    "ied_brut": 0.538767628124637
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.5962,
+    "ied_brut": 0.5962443929653622
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.6407,
+    "ied_brut": 0.6407062966989585
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.3775,
+    "ied_brut": 0.3775398059539613
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.449,
+    "ied_brut": 0.44897302343719747
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.4969,
+    "ied_brut": 0.49687032747113513
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.5339,
+    "ied_brut": 0.5339219139157987
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.4276,
+    "ied_brut": 0.4275891195129718
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 1.0,
     "ied": 0.4987,
-    "ied_brut": 0.498655029077635
+    "ied_brut": 0.49866347878922523
    },
    {
     "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
+    "agregation": "CES ρ = −1 (harmonique)",
     "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
+    "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 1.5,
-    "ied": 0.5708,
-    "ied_brut": 0.5708175139060147
+    "ied": 0.5279,
+    "ied_brut": 0.5279136166302286
    },
    {
     "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
+    "agregation": "CES ρ = −1 (harmonique)",
     "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.6283,
-    "ied_brut": 0.6282659677708523
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
     "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.4596,
-    "ied_brut": 0.4596484264782053
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.65,
-    "ied_brut": 0.6500410386489304
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.7961,
-    "ied_brut": 0.7961344282793392
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.9193,
-    "ied_brut": 0.9192968529564106
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.4196,
-    "ied_brut": 0.4195996861731132
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.5934,
-    "ied_brut": 0.5934035669535112
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.7268,
-    "ied_brut": 0.7267679752917883
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.8392,
-    "ied_brut": 0.8391993723462264
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.4208,
-    "ied_brut": 0.42081087570384573
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.5004,
-    "ied_brut": 0.5004312874575391
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.5538,
-    "ied_brut": 0.5538182578816128
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.5951,
-    "ied_brut": 0.5951164476144774
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.3841,
-    "ied_brut": 0.3841460151108316
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.4568,
-    "ied_brut": 0.45682917436974374
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.5056,
-    "ied_brut": 0.5055645876666209
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.5433,
-    "ied_brut": 0.5432645045013179
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.4616,
-    "ied_brut": 0.46155171962187125
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.5489,
-    "ied_brut": 0.5488805889160703
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.6074,
-    "ied_brut": 0.6074362238278798
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.6527,
-    "ied_brut": 0.6527327016258744
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.3846,
-    "ied_brut": 0.384626433018226
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.4574,
-    "ied_brut": 0.4574004907633919
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.5062,
-    "ied_brut": 0.5061968531898997
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
     "ibd": 2.0,
     "ied": 0.5439,
-    "ied_brut": 0.5439439180215621
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.4322,
-    "ied_brut": 0.4321809560464463
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.5049,
-    "ied_brut": 0.5049198740044825
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.5349,
-    "ied_brut": 0.5349306655901388
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.5513,
-    "ied_brut": 0.5513148442904736
+    "ied_brut": 0.5438643611783367
    },
    {
     "normalisation": "ratio : T/x",
@@ -3897,8 +3897,8 @@
     "poids": "égaux (V1.0)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 0.5,
-    "ied": 0.3843,
-    "ied_brut": 0.38426506550038547
+    "ied": 0.3791,
+    "ied_brut": 0.37905326497949127
    },
    {
     "normalisation": "ratio : T/x",
@@ -3906,8 +3906,8 @@
     "poids": "égaux (V1.0)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 1.0,
-    "ied": 0.4407,
-    "ied_brut": 0.4407156020652696
+    "ied": 0.4339,
+    "ied_brut": 0.4338736761583122
    },
    {
     "normalisation": "ratio : T/x",
@@ -3915,8 +3915,8 @@
     "poids": "égaux (V1.0)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 1.5,
-    "ied": 0.4634,
-    "ied_brut": 0.4634079479289751
+    "ied": 0.4558,
+    "ied_brut": 0.4558493463441686
    },
    {
     "normalisation": "ratio : T/x",
@@ -3924,8 +3924,8 @@
     "poids": "égaux (V1.0)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 2.0,
-    "ied": 0.4757,
-    "ied_brut": 0.475653595519231
+    "ied": 0.4677,
+    "ied_brut": 0.46769367159334246
    },
    {
     "normalisation": "ratio : T/x",
@@ -3942,8 +3942,8 @@
     "poids": "IBD renforcé (2, 1, 1)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 0.5,
-    "ied": 0.4474,
-    "ied_brut": 0.44735039406532423
+    "ied": 0.4437,
+    "ied_brut": 0.4436517255513532
    },
    {
     "normalisation": "ratio : T/x",
@@ -3951,8 +3951,8 @@
     "poids": "IBD renforcé (2, 1, 1)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 1.0,
-    "ied": 0.5762,
-    "ied_brut": 0.576241274728595
+    "ied": 0.5701,
+    "ied_brut": 0.5701188260172956
    },
    {
     "normalisation": "ratio : T/x",
@@ -3960,8 +3960,8 @@
     "poids": "IBD renforcé (2, 1, 1)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 1.5,
-    "ied": 0.6375,
-    "ied_brut": 0.6374633945757902
+    "ied": 0.63,
+    "ied_brut": 0.6299793396021505
    },
    {
     "normalisation": "ratio : T/x",
@@ -3969,8 +3969,8 @@
     "poids": "IBD renforcé (2, 1, 1)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 2.0,
-    "ied": 0.6732,
-    "ied_brut": 0.6732264986726433
+    "ied": 0.6649,
+    "ied_brut": 0.6648846383856336
    },
    {
     "normalisation": "ratio : T/x",
@@ -3987,8 +3987,8 @@
     "poids": "IBD renforcé (2, 1, 1)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 0.5,
-    "ied": 0.4079,
-    "ied_brut": 0.4078673139315884
+    "ied": 0.4035,
+    "ied_brut": 0.4034513252434367
    },
    {
     "normalisation": "ratio : T/x",
@@ -3996,8 +3996,8 @@
     "poids": "IBD renforcé (2, 1, 1)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 1.0,
-    "ied": 0.5124,
-    "ied_brut": 0.5123534206671805
+    "ied": 0.5054,
+    "ied_brut": 0.5054043533059882
    },
    {
     "normalisation": "ratio : T/x",
@@ -4005,1664 +4005,1664 @@
     "poids": "IBD renforcé (2, 1, 1)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 1.5,
-    "ied": 0.5602,
-    "ied_brut": 0.560189232225817
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.5876,
-    "ied_brut": 0.5876208027536928
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.4034,
-    "ied_brut": 0.40339417794566346
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.4486,
-    "ied_brut": 0.4486387420851693
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.4661,
-    "ied_brut": 0.46606324439322855
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.4753,
-    "ied_brut": 0.47529310465970487
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.371,
-    "ied_brut": 0.3710081714135383
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.4089,
-    "ied_brut": 0.40893800695941573
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.4234,
-    "ied_brut": 0.42336552823713347
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.431,
-    "ied_brut": 0.43096790128635626
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.449,
-    "ied_brut": 0.4489967322500723
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.5058,
-    "ied_brut": 0.5057688753235944
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.528,
-    "ied_brut": 0.5280237049395505
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.5399,
-    "ied_brut": 0.5399020840531475
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.3759,
-    "ied_brut": 0.375943412902672
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.4149,
-    "ied_brut": 0.4149421002322508
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.4298,
-    "ied_brut": 0.4298040843530727
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.4376,
-    "ied_brut": 0.4376415903113474
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.3498,
-    "ied_brut": 0.349835461533212
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.3538,
-    "ied_brut": 0.35375202249789145
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.3539,
-    "ied_brut": 0.35386557497651455
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.3539,
-    "ied_brut": 0.35387872364648837
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.3337,
-    "ied_brut": 0.3336550164611014
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.3366,
-    "ied_brut": 0.3365818800320304
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.3367,
-    "ied_brut": 0.33666610779874695
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.3367,
-    "ied_brut": 0.33667585854030624
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.3665,
-    "ied_brut": 0.3665453348321215
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.3746,
-    "ied_brut": 0.37456434382975706
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.3748,
-    "ied_brut": 0.3748045974996474
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.3748,
-    "ied_brut": 0.37483244723311315
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.3504,
-    "ied_brut": 0.35037759265877416
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.3564,
-    "ied_brut": 0.3564129710356883
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.3566,
-    "ied_brut": 0.3565912288371407
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.3566,
-    "ied_brut": 0.3566118823618982
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.3262,
-    "ied_brut": 0.3261651244994013
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.3281,
-    "ied_brut": 0.3280640394456922
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.3281,
-    "ied_brut": 0.32811819125663955
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.3281,
-    "ied_brut": 0.3281244584273496
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.3177,
-    "ied_brut": 0.3176643974543604
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.3193,
-    "ied_brut": 0.3192815371887039
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.3193,
-    "ied_brut": 0.31932754978719313
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.3193,
-    "ied_brut": 0.3193328746061152
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.3669,
-    "ied_brut": 0.36685391795812516
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.3708,
-    "ied_brut": 0.3707535032054208
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.3709,
-    "ied_brut": 0.3708663669058679
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.3709,
-    "ied_brut": 0.3708794350944711
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.3379,
-    "ied_brut": 0.3379117326423878
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.3403,
-    "ied_brut": 0.3402677745304525
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.3403,
-    "ied_brut": 0.34033520081705715
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "CES ρ = −5",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.3403,
-    "ied_brut": 0.34034300515173344
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "ratio : T/x",
-    "agregation": "minimum",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.2353,
-    "ied_brut": 0.23530277102683486
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.5581,
-    "ied_brut": 0.5581074048566983
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.7032,
-    "ied_brut": 0.7031712674811543
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.8049,
-    "ied_brut": 0.8049301648399559
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.8859,
-    "ied_brut": 0.8859402815807647
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.5125,
-    "ied_brut": 0.5124629460223442
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.6457,
-    "ied_brut": 0.6456628529846916
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.7391,
-    "ied_brut": 0.7390994636991945
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.8135,
-    "ied_brut": 0.8134842196105918
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.543,
-    "ied_brut": 0.5429762572644062
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.7679,
-    "ied_brut": 0.7678843870699061
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.9405,
-    "ied_brut": 0.9404624648855414
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 1.086,
-    "ied_brut": 1.0859525145288125
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.5093,
-    "ied_brut": 0.50931838437139
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.7203,
-    "ied_brut": 0.7202849667439727
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.8822,
-    "ied_brut": 0.8821653189601418
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 1.0186,
-    "ied_brut": 1.01863676874278
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.5472,
-    "ied_brut": 0.5472224365371272
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.6508,
-    "ied_brut": 0.6507608150190767
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.7202,
-    "ied_brut": 0.7201852280310577
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.7739,
-    "ied_brut": 0.7738893913856556
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.5133,
-    "ied_brut": 0.5133013525730371
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.6104,
-    "ied_brut": 0.6104216206203761
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.6755,
-    "ied_brut": 0.6755425709347391
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.7259,
-    "ied_brut": 0.7259177343932429
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.5851,
-    "ied_brut": 0.5850710631155934
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.6958,
-    "ied_brut": 0.6957706710392698
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.77,
-    "ied_brut": 0.76999682189692
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.8274,
-    "ied_brut": 0.8274154324101173
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.5148,
-    "ied_brut": 0.5147847173354626
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.6122,
-    "ied_brut": 0.6121856485499967
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.6775,
-    "ied_brut": 0.6774947887502968
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "moyenne géométrique (V1.0)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.728,
-    "ied_brut": 0.7280155289582113
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.5484,
-    "ied_brut": 0.5483690383895845
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.671,
-    "ied_brut": 0.6710255910979864
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.7251,
-    "ied_brut": 0.7250869102715868
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.7555,
-    "ied_brut": 0.7555212762632633
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.5082,
-    "ied_brut": 0.5081683424643764
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.6118,
-    "ied_brut": 0.6118009708973828
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.6564,
-    "ied_brut": 0.6564232344717633
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.6813,
-    "ied_brut": 0.681267675072436
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.5354,
-    "ied_brut": 0.5354201592704301
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.7312,
-    "ied_brut": 0.7311587178527793
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.8326,
-    "ied_brut": 0.8326218369836438
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.8947,
-    "ied_brut": 0.8947007881306485
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.5061,
-    "ied_brut": 0.5061013379393923
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.6776,
-    "ied_brut": 0.6775577899525017
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.7638,
-    "ied_brut": 0.7638122837746567
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.8157,
-    "ied_brut": 0.815734627863177
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.5363,
-    "ied_brut": 0.5363418708032045
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.6194,
-    "ied_brut": 0.619393543816727
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.6531,
-    "ied_brut": 0.6531042571779997
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.6714,
-    "ied_brut": 0.6713741451940615
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.5069,
-    "ied_brut": 0.5069247924590515
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.5805,
-    "ied_brut": 0.5804911286933508
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.61,
-    "ied_brut": 0.6099993986451675
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.6259,
-    "ied_brut": 0.6259078747794481
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.5752,
-    "ied_brut": 0.5751774628792863
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.6718,
-    "ied_brut": 0.6717749099640581
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.7116,
-    "ied_brut": 0.7116118240499335
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.7334,
-    "ied_brut": 0.7333561965802153
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.5115,
-    "ied_brut": 0.5115122496919499
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.5865,
-    "ied_brut": 0.5865146003700668
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.6167,
-    "ied_brut": 0.6166543310835624
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −1 (harmonique)",
-    "poids": "IRNR renforcé (1, 1, 2)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.6329,
-    "ied_brut": 0.6329164421359427
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.507,
-    "ied_brut": 0.5069780979825274
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
     "ied": 0.5519,
-    "ied_brut": 0.5519316821589882
+    "ied_brut": 0.5518924985245238
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.5785,
+    "ied_brut": 0.5784982348777494
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.4004,
+    "ied_brut": 0.40038420925661855
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.4449,
+    "ied_brut": 0.4449188274884553
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.4621,
+    "ied_brut": 0.4620500583381886
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.4711,
+    "ied_brut": 0.4711201029656711
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.3674,
+    "ied_brut": 0.3673506890810771
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.4045,
+    "ied_brut": 0.40449892917205527
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.4186,
+    "ied_brut": 0.41860952109058597
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.426,
+    "ied_brut": 0.4260405473188491
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.4416,
+    "ied_brut": 0.44160640029887765
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.4964,
+    "ied_brut": 0.4964109651455862
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.5178,
+    "ied_brut": 0.5178324402669713
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.5293,
+    "ied_brut": 0.5292517624190144
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.3685,
+    "ied_brut": 0.36850779511810977
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.4059,
+    "ied_brut": 0.40590233912408474
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.4201,
+    "ied_brut": 0.4201127342514582
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.4276,
+    "ied_brut": 0.42759770258447505
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.3491,
+    "ied_brut": 0.349104218758781
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.353,
+    "ied_brut": 0.3529705444691575
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.3531,
+    "ied_brut": 0.3530825989473156
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.3531,
+    "ied_brut": 0.35309557400471114
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.3303,
+    "ied_brut": 0.33032763016076966
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.3331,
+    "ied_brut": 0.3330800917229683
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.3332,
+    "ied_brut": 0.3331591935166008
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.3332,
+    "ied_brut": 0.33316835045188187
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.3658,
+    "ied_brut": 0.36581947989120145
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.3737,
+    "ied_brut": 0.3737384041450232
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.374,
+    "ied_brut": 0.37397549162080107
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.374,
+    "ied_brut": 0.3740029736863248
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.347,
+    "ied_brut": 0.3470268690194159
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.3527,
+    "ied_brut": 0.352710028358993
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.3529,
+    "ied_brut": 0.35287744599757825
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.3529,
+    "ied_brut": 0.35289684189151943
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.3258,
+    "ied_brut": 0.32580384060525935
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.3277,
+    "ied_brut": 0.32768998673871336
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.3277,
+    "ied_brut": 0.32774376899499635
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.3277,
+    "ied_brut": 0.32774999337633576
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.3158,
+    "ied_brut": 0.31578275985908344
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.3173,
+    "ied_brut": 0.3173425687838055
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.3174,
+    "ied_brut": 0.31738692947349567
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.3174,
+    "ied_brut": 0.31739206305056494
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.3654,
+    "ied_brut": 0.365403514599806
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.3692,
+    "ied_brut": 0.369209090571836
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.3693,
+    "ied_brut": 0.3693191605355679
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.3693,
+    "ied_brut": 0.36933190497633744
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.3326,
+    "ied_brut": 0.332619311442985
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.3348,
+    "ied_brut": 0.3347590122732087
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.3348,
+    "ied_brut": 0.3348201455602132
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "CES ρ = −5",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.3348,
+    "ied_brut": 0.3348272211362786
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "ratio : T/x",
+    "agregation": "minimum",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.2353,
+    "ied_brut": 0.23530277102683486
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.5535,
+    "ied_brut": 0.553510460446842
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.6974,
+    "ied_brut": 0.6973794804539799
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.7983,
+    "ied_brut": 0.7983002237401138
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.8786,
+    "ied_brut": 0.8786430871887195
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.5078,
+    "ied_brut": 0.5077662257202304
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.6397,
+    "ied_brut": 0.6397453562105899
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.7323,
+    "ied_brut": 0.7323256208616169
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.806,
+    "ied_brut": 0.806028640862216
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.5396,
+    "ied_brut": 0.5396185562439796
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.7631,
+    "ied_brut": 0.7631358807484248
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.9346,
+    "ied_brut": 0.9346467561215366
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 1.0792,
+    "ied_brut": 1.0792371124879592
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.5058,
+    "ied_brut": 0.505813432922701
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.7153,
+    "ied_brut": 0.7153282168697775
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.8761,
+    "ied_brut": 0.8760945649729504
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 1.0116,
+    "ied_brut": 1.011626865845402
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.5438,
+    "ied_brut": 0.5438384776457786
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.6467,
+    "ied_brut": 0.6467365870286083
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.7157,
+    "ied_brut": 0.7157316876732542
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.7691,
+    "ied_brut": 0.7691037508269974
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.5098,
+    "ied_brut": 0.5097689917266182
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.6062,
+    "ied_brut": 0.6062209119690575
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.6709,
+    "ied_brut": 0.6708937226203963
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.7209,
+    "ied_brut": 0.7209222217770415
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.5779,
+    "ied_brut": 0.5778574158116391
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.6872,
+    "ied_brut": 0.6871921503402871
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.7605,
+    "ied_brut": 0.7605031281415809
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.8172,
+    "ied_brut": 0.8172137945586889
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.5077,
+    "ied_brut": 0.5077239583679495
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.6038,
+    "ied_brut": 0.6037889437485109
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.6682,
+    "ied_brut": 0.6682023073614316
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "moyenne géométrique (V1.0)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.718,
+    "ied_brut": 0.718030107865707
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.5447,
+    "ied_brut": 0.544658292643466
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.6655,
+    "ied_brut": 0.6654775883270299
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.7186,
+    "ied_brut": 0.7186132568981899
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.7485,
+    "ied_brut": 0.7484954081784368
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.5036,
+    "ied_brut": 0.5035899679007305
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.6052,
+    "ied_brut": 0.6051769878651552
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.6488,
+    "ied_brut": 0.6488037785803541
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.6731,
+    "ied_brut": 0.6730641429799276
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.5328,
+    "ied_brut": 0.532762168234279
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.7262,
+    "ied_brut": 0.7262110568579546
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.8262,
+    "ied_brut": 0.8262117403871179
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.8873,
+    "ied_brut": 0.8873034511027064
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.5027,
+    "ied_brut": 0.5026876516340005
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.6715,
+    "ied_brut": 0.6714532905343072
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.7561,
+    "ied_brut": 0.7560635127865499
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.8069,
+    "ied_brut": 0.8069026504868735
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.5337,
+    "ied_brut": 0.5336747433618055
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.6158,
+    "ied_brut": 0.6158392001325212
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.6492,
+    "ied_brut": 0.6491537260854819
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.6672,
+    "ied_brut": 0.6672002052215043
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.5035,
+    "ied_brut": 0.5035000261938434
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.576,
+    "ied_brut": 0.5760046102854706
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.605,
+    "ied_brut": 0.6050471037172198
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.6207,
+    "ied_brut": 0.6206950086024979
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.5691,
+    "ied_brut": 0.5690774792302293
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.6635,
+    "ied_brut": 0.6634687618682215
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.7023,
+    "ied_brut": 0.7022981699762604
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.7235,
+    "ied_brut": 0.7234686151622481
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.5046,
+    "ied_brut": 0.5045858270285473
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.5774,
+    "ied_brut": 0.5774260812126863
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.6066,
+    "ied_brut": 0.6066157263517951
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −1 (harmonique)",
+    "poids": "IRNR renforcé (1, 1, 2)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.6223,
+    "ied_brut": 0.6223459274698878
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.5059,
+    "ied_brut": 0.5059101635495338
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.5502,
+    "ied_brut": 0.5501596305936606
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5670,8 +5670,8 @@
     "poids": "égaux (V1.0)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 1.5,
-    "ied": 0.5536,
-    "ied_brut": 0.5535828257569759
+    "ied": 0.5518,
+    "ied_brut": 0.551778988350904
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5679,8 +5679,8 @@
     "poids": "égaux (V1.0)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 2.0,
-    "ied": 0.5538,
-    "ied_brut": 0.5537757350108689
+    "ied": 0.552,
+    "ied_brut": 0.5519681534496297
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5697,8 +5697,8 @@
     "poids": "égaux (V1.0)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 0.5,
-    "ied": 0.4881,
-    "ied_brut": 0.4881491882260745
+    "ied": 0.4848,
+    "ied_brut": 0.48476755458411175
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5706,152 +5706,152 @@
     "poids": "égaux (V1.0)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 1.0,
-    "ied": 0.5222,
-    "ied_brut": 0.5222326663503831
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.5234,
-    "ied_brut": 0.5234149266736833
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "égaux (V1.0)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.5236,
-    "ied_brut": 0.5235527183743276
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.5052,
-    "ied_brut": 0.5051784833234736
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.5826,
-    "ied_brut": 0.5826431723256987
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
-    "ied": 0.5861,
-    "ied_brut": 0.5861008622355721
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 2.0,
-    "ied": 0.5865,
-    "ied_brut": 0.5865088389132501
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 0.5,
-    "ied": 0.491,
-    "ied_brut": 0.4909555272661501
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.0,
-    "ied": 0.5517,
-    "ied_brut": 0.551739860516265
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 1.5,
-    "ied": 0.5542,
-    "ied_brut": 0.5542225539513068
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IBD renforcé (2, 1, 1)",
-    "seuil_irnr": "5 t (Bringezu)",
-    "ibd": 2.0,
-    "ied": 0.5545,
-    "ied_brut": 0.5545140851202449
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.0,
-    "ied": 0.0,
-    "ied_brut": 0.0
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 0.5,
-    "ied": 0.4911,
-    "ied_brut": 0.49114846018620056
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.0,
-    "ied": 0.5164,
-    "ied_brut": 0.5163695245460027
-   },
-   {
-    "normalisation": "hyperbolique : 2/(1 + x/T)",
-    "agregation": "CES ρ = −5",
-    "poids": "IEE renforcé (1, 2, 1)",
-    "seuil_irnr": "7,2 t (O'Neill)",
-    "ibd": 1.5,
     "ied": 0.5172,
-    "ied_brut": 0.5171965019038528
+    "ied_brut": 0.5172042987518125
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.5183,
+    "ied_brut": 0.5183195224404353
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "égaux (V1.0)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.5184,
+    "ied_brut": 0.5184494542422245
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.5044,
+    "ied_brut": 0.5043931374462991
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.5808,
+    "ied_brut": 0.5808036224435832
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.5842,
+    "ied_brut": 0.5841953717295083
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 2.0,
+    "ied": 0.5846,
+    "ied_brut": 0.5845954409930944
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 0.5,
+    "ied": 0.4883,
+    "ied_brut": 0.48831814606120505
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.0,
+    "ied": 0.5465,
+    "ied_brut": 0.5464933735925254
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 1.5,
+    "ied": 0.5488,
+    "ied_brut": 0.5488362604953376
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IBD renforcé (2, 1, 1)",
+    "seuil_irnr": "5 t (Bringezu)",
+    "ibd": 2.0,
+    "ied": 0.5491,
+    "ied_brut": 0.5491111789656234
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.0,
+    "ied": 0.0,
+    "ied_brut": 0.0
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 0.5,
+    "ied": 0.4905,
+    "ied_brut": 0.4904848175942724
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.0,
+    "ied": 0.5155,
+    "ied_brut": 0.5154743214289648
+   },
+   {
+    "normalisation": "hyperbolique : 2/(1 + x/T)",
+    "agregation": "CES ρ = −5",
+    "poids": "IEE renforcé (1, 2, 1)",
+    "seuil_irnr": "7,2 t (O'Neill)",
+    "ibd": 1.5,
+    "ied": 0.5163,
+    "ied_brut": 0.5162926998189077
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5859,8 +5859,8 @@
     "poids": "IEE renforcé (1, 2, 1)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 2.0,
-    "ied": 0.5173,
-    "ied_brut": 0.5172926720966423
+    "ied": 0.5164,
+    "ied_brut": 0.5163878655985124
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5877,8 +5877,8 @@
     "poids": "IEE renforcé (1, 2, 1)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 0.5,
-    "ied": 0.479,
-    "ied_brut": 0.4790068973857977
+    "ied": 0.4767,
+    "ied_brut": 0.4767277253432242
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5886,8 +5886,8 @@
     "poids": "IEE renforcé (1, 2, 1)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 1.0,
-    "ied": 0.5003,
-    "ied_brut": 0.5002993491555299
+    "ied": 0.4974,
+    "ied_brut": 0.49735076540538653
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5895,8 +5895,8 @@
     "poids": "IEE renforcé (1, 2, 1)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 1.5,
-    "ied": 0.501,
-    "ied_brut": 0.5009829522707054
+    "ied": 0.498,
+    "ied_brut": 0.498010469551624
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5904,8 +5904,8 @@
     "poids": "IEE renforcé (1, 2, 1)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 2.0,
-    "ied": 0.5011,
-    "ied_brut": 0.5010623867452078
+    "ied": 0.4981,
+    "ied_brut": 0.49808711672098527
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5922,8 +5922,8 @@
     "poids": "IRNR renforcé (1, 1, 2)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 0.5,
-    "ied": 0.5288,
-    "ied_brut": 0.5287769008296903
+    "ied": 0.5267,
+    "ied_brut": 0.5267256711411856
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5931,8 +5931,8 @@
     "poids": "IRNR renforcé (1, 1, 2)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 1.0,
-    "ied": 0.5712,
-    "ied_brut": 0.5712406709312303
+    "ied": 0.568,
+    "ied_brut": 0.567997773892914
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5940,8 +5940,8 @@
     "poids": "IRNR renforcé (1, 1, 2)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 1.5,
-    "ied": 0.5728,
-    "ied_brut": 0.5727612936065706
+    "ied": 0.5695,
+    "ied_brut": 0.5694670008130567
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5949,8 +5949,8 @@
     "poids": "IRNR renforcé (1, 1, 2)",
     "seuil_irnr": "7,2 t (O'Neill)",
     "ibd": 2.0,
-    "ied": 0.5729,
-    "ied_brut": 0.5729387576344698
+    "ied": 0.5696,
+    "ied_brut": 0.5696384234861538
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5967,8 +5967,8 @@
     "poids": "IRNR renforcé (1, 1, 2)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 0.5,
-    "ied": 0.4954,
-    "ied_brut": 0.495380455927769
+    "ied": 0.4899,
+    "ied_brut": 0.4899091604260431
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5976,8 +5976,8 @@
     "poids": "IRNR renforcé (1, 1, 2)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 1.0,
-    "ied": 0.5221,
-    "ied_brut": 0.5221276442530148
+    "ied": 0.5147,
+    "ied_brut": 0.5146994629343883
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5985,8 +5985,8 @@
     "poids": "IRNR renforcé (1, 1, 2)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 1.5,
-    "ied": 0.523,
-    "ied_brut": 0.5230117604965008
+    "ied": 0.5155,
+    "ied_brut": 0.5155104589066932
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
@@ -5994,8 +5994,8 @@
     "poids": "IRNR renforcé (1, 1, 2)",
     "seuil_irnr": "5 t (Bringezu)",
     "ibd": 2.0,
-    "ied": 0.5231,
-    "ied_brut": 0.523114607033869
+    "ied": 0.5156,
+    "ied_brut": 0.5156047624421244
    },
    {
     "normalisation": "hyperbolique : 2/(1 + x/T)",
