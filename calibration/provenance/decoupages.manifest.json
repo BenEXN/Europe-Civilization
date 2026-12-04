@@ -1,14 +1,14 @@
 {
   "ciem_ecoregions.json": {
     "bytes": 51487625,
-    "retrieved": "2026-12-04T06:47:54+00:00",
-    "sha256": "36fe6d85f649e8bd3ca7ef5a947b0faa0b1b05bfb51b197457f104be5841625a",
+    "retrieved": "2026-12-04T15:22:27+00:00",
+    "sha256": "671e311c1647261e72cad1ced0d78d65e47f152c966421c8d71d5aeb2d9003b5",
     "url": "https://geo.vliz.be/geoserver/MarineRegions/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=MarineRegions%3Aices_ecoregions&outputFormat=application%2Fjson&srsName=EPSG%3A4326"
   },
   "ciem_zones.json": {
     "bytes": 52322721,
-    "retrieved": "2026-12-04T06:45:43+00:00",
-    "sha256": "747cc404d46fedb86ff701f62dcb1eed8918e6a20b8812c5ba8fca975387d53f",
+    "retrieved": "2026-12-04T15:20:04+00:00",
+    "sha256": "423f5c40f8e8602f8872e2aecf380e141dd19dadc5cd62a782899b853768c046",
     "url": "https://geo.vliz.be/geoserver/MarineRegions/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=MarineRegions%3Aices_areas&outputFormat=application%2Fjson&srsName=EPSG%3A4326"
   }
 }
